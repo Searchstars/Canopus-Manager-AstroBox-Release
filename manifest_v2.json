@@ -34,5 +34,18 @@
       "versionCode": 131077
     }
   },
-  "ext": {}
+  "ext": {
+    "i18n": {
+      "en": {
+        "name": "Canopus Module Manager",
+        "description": "The on-device module manager and injector for Canopus.<br/><span style=\"color: #ff6b6b; font-size: 26px; font-weight: 700\">Read the [installation guide](https://abox.run/docs/usage/canopus/install) before installing to check whether your device and firmware version are supported. Updating your firmware can make all Canopus features unavailable until the manager is updated. After each device restart, switch to this watch face and tap Run to activate Canopus again.</span><br/><span style=\"color: #ff6b6b; font-size: 20px; font-weight: 700\">For device safety, the manager installed through AstroBox only loads modules from the official AstroBox Community source.</span>"
+      },
+      "zh-Hant": {
+        "name": "Canopus 模組管理器",
+        "description": "為 Canopus 模組打造的手環端管理器與注入器。<br/><span style=\"color: #ff6b6b; font-size: 26px; font-weight: 700\">安裝前請先閱讀[安裝指南](https://abox.run/docs/usage/canopus/install)，確認支援的裝置及韌體版本。更新韌體後，在管理器推出相容版本之前，所有 Canopus 功能都可能無法使用。每次裝置重新啟動後，請切換到這個錶面，點選 Run 重新啟用 Canopus。</span><br/><span style=\"color: #ff6b6b; font-size: 20px; font-weight: 700\">為維護裝置安全，從 AstroBox 安裝的 Canopus 管理器只能載入 AstroBox 官方社群來源的模組。</span>",
+        "cover": "media/zh-Hant/cover.png",
+        "preview": ["media/zh-Hant/cover.png"]
+      }
+    }
+  }
 }
