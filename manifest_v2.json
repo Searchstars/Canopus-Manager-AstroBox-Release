@@ -19,22 +19,27 @@
   "links": [],
   "downloads": {
     "xmb10p": {
-      "version": "2.0.5",
-      "file_name": "ci-10p-043-036.v131077.bin",
-      "versionCode": 131077
+      "version": "2.0.6",
+      "file_name": "ci-10p-043-036.v131078.bin",
+      "versionCode": 131078
     },
     "xmb11": {
-      "version": "2.0.5",
-      "file_name": "ci-11-155+179.v131077.bin",
-      "versionCode": 131077
+      "version": "2.0.6",
+      "file_name": "ci-11-155+179.v131078.bin",
+      "versionCode": 131078
     },
     "xmb11nfc": {
-      "version": "2.0.5",
-      "file_name": "ci-11-155+179.v131077.bin",
-      "versionCode": 131077
+      "version": "2.0.6",
+      "file_name": "ci-11-155+179.v131078.bin",
+      "versionCode": 131078
     }
   },
   "ext": {
+    "forceUpdate": {
+      "version": "2.0.6",
+      "strategy": "prompt",
+      "reason": "紧急修复：解决多模块同时启用时偶发错误码（-5 / -26）及重复重启导致模块被误隔离（-25）的问题；修复注册表未刷盘且无备份导致重启后已安装模块离奇消失的严重数据丢失缺陷；同步优化小米手环 11 表盘容错与激活体验。强烈建议所有用户立即更新。"
+    },
     "i18n": {
       "en": {
         "name": "Canopus Module Manager",
