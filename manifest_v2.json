@@ -18,27 +18,42 @@
   },
   "links": [],
   "downloads": {
+    "xmb9p": {
+      "version": "2.1.0",
+      "file_name": "ci-9p-190.v131328.bin",
+      "versionCode": 131328
+    },
+    "xmb10": {
+      "version": "2.1.0",
+      "file_name": "ci-10-28+33.v131328.bin",
+      "versionCode": 131328
+    },
+    "xmb10nfc": {
+      "version": "2.1.0",
+      "file_name": "ci-10-28+33.v131328.bin",
+      "versionCode": 131328
+    },
     "xmb10p": {
-      "version": "2.0.6",
-      "file_name": "ci-10p-043-036.v131078.bin",
-      "versionCode": 131078
+      "version": "2.1.0",
+      "file_name": "ci-10p-043-036.v131328.bin",
+      "versionCode": 131328
     },
     "xmb11": {
-      "version": "2.0.6",
-      "file_name": "ci-11-155+179.v131078.bin",
-      "versionCode": 131078
+      "version": "2.1.0",
+      "file_name": "ci-11-139+155+179+188.v131328.bin",
+      "versionCode": 131328
     },
     "xmb11nfc": {
-      "version": "2.0.6",
-      "file_name": "ci-11-155+179.v131078.bin",
-      "versionCode": 131078
+      "version": "2.1.0",
+      "file_name": "ci-11-139+155+179+188.v131328.bin",
+      "versionCode": 131328
     }
   },
   "ext": {
     "forceUpdate": {
-      "version": "2.0.6",
+      "version": "2.1.0",
       "strategy": "prompt",
-      "reason": "问题修复：解决多模块同时启用时偶发错误码（-5 / -26）及重复重启导致模块被误隔离（-25）的问题；修复注册表未刷盘且无备份导致重启后已安装模块离奇消失的严重数据丢失缺陷；同步优化小米手环 11 表盘容错与激活体验。强烈建议所有用户立即更新。"
+      "reason": "新增小米手环 9 Pro（3.1.190）、小米手环 10（3.1.28 / 3.1.33）及小米手环 11（4.100.188）支持；修复从管理器打开模块页的返回栈、确认弹窗层级与入页动画体验。"
     },
     "i18n": {
       "en": {
